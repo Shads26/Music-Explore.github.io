@@ -1,0 +1,231 @@
+/* =========================================
+   1. STYLE GÉNÉRAL (Police et fond)
+   ========================================= */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5e8f5; /* Fond gris très clair */
+    color: #000000;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   2. EN-TÊTE (Header)
+   ========================================= */
+header {
+    background-color: #262626; /* Bleu foncé */
+    color: #f5e8f5;
+    padding: 15px 30px;
+}
+
+/* Le conteneur du logo + titre + menu */
+.logo-container {
+    display: flex; /* Aligne les éléments sur une ligne */
+    align-items: center; /* Centre verticalement */
+    justify-content: space-between; /* Espace entre le logo/titre et le menu */
+    flex-wrap: wrap; /* Passe à la ligne sur petit écran */
+    max-width: 1200px;
+    margin: 0 auto; /* Centre le contenu */
+}
+
+/* Le logo */
+.logo-container img {
+    width: 80px;
+    height: auto;
+}
+
+/* Le titre principal */
+.logo-container h1 {
+    font-size: 1.8rem;
+    margin: 0 0 0 15px; /* Marge à gauche pour l'éloigner du logo */
+    flex-grow: 1; /* Le titre prend l'espace disponible */
+}
+
+/* =========================================
+   3. MENU DE NAVIGATION (Nav)
+   ========================================= */
+nav ul {
+    list-style-type: none; /* Enlève les puces */
+    margin: 0;
+    padding: 0;
+    display: flex; /* Menu horizontal */
+    gap: 30px; /* Espace entre les liens */
+}
+
+nav ul li a {
+    color: #f5e8f5;
+    text-decoration: none; /* Enlève le soulignement */
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s; /* Animation fluide */
+}
+
+nav ul li a:hover {
+    background-color: #f5e8f5; /* Orange au survol */
+}
+
+/* =========================================
+   4. CONTENU PRINCIPAL (Main)
+   ========================================= */
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    text-align: center; /* Centre le titre et l'image */
+}
+
+
+main h1 {
+    color: #262626;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+main p {
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: 0 auto 30px auto; /* Centre le paragraphe */
+    text-align: justify; /* Justifie le texte */
+}
+
+/* L'image de diversité */
+main img {
+    max-width: 75%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* =========================================
+   5. SECTION ACTIVITÉS (Cartes)
+   ========================================= */
+#activites {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+}
+
+#activites h2 {
+    color: #262626;
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+
+#activites {
+    display: flex;
+    flex-wrap: wrap; /* Permet de passer à la ligne */
+    justify-content: center; /* Centre les cartes */
+    gap: 25px; /* Espace entre les cartes */
+}
+
+#activites h2 {
+    width: 100%; /* Le titre prend toute la largeur */
+}
+
+/* Les cartes d'activités */
+.carte-activite {
+    background-color: #262626;
+    border-radius: 8px;
+    padding: 20px;
+    width: 300px; /* Largeur fixe pour chaque carte */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s; /* Animation au survol */
+}
+
+.carte-activite:hover {
+    transform: translateY(-5px); /* La carte monte légèrement au survol */
+}
+
+.carte-activite h3 {
+    color: #f5e8f5; /* Titre en orange */
+    font-size: 1.5rem;
+    margin-top: 0;
+}
+
+.carte-activite p {
+    color: #f5e8f5;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+.activite-detail {
+  display: flex;
+  flex-direction: row-reverse;   /* image à droite, texte à gauche */
+  align-items: flex-start;       /* aligne en haut */
+  gap: 30px;                     /* espace entre texte et image */
+  max-width: 1000px;
+  margin: 0 auto;                /* centre le bloc */
+  padding: 20px;
+}
+
+.activite-detail img {
+  width: 300px;                  /* taille de l'image */
+  height: auto;
+  flex-shrink: 0;                /* l'image ne se compresse pas */
+}
+
+.texte-activite {
+  flex: 1;                       /* le texte prend le reste de la place */
+  text-align: left;              /* texte aligné à gauche */
+}
+
+/* =========================================
+   6. BOUTONS (Class "bouton")
+   ========================================= */
+.bouton {
+    display: inline-block;
+    background-color: #f5e8f5;
+    color: #262626;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.bouton:hover {
+    background-color: white; /* Orange plus foncé au survol */
+}
+
+/* =========================================
+   7. PIED DE PAGE (Footer)
+   ========================================= */
+footer {
+    background-color: #262626;
+    color: #f5e8f5;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* =========================================
+   8. RESPONSIVE (Petits écrans)
+   ========================================= */
+@media (max-width: 768px) {
+    /* Le menu passe en colonne */
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 15px;
+    }
+
+    /* Les cartes prennent toute la largeur */
+    .carte-activite {
+        width: 100%;
+    }
+
+    /* Le titre principal est plus petit */
+    main h1 {
+        font-size: 1.8rem;
+    }
+}
